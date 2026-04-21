@@ -1,0 +1,10 @@
+# 编译输出
+**/obj/
+**/bin/
+
+# 备份 zip（已有 git 不需要）
+backups/
+
+# IDE
+.vs/
+*.user
