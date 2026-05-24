@@ -1,0 +1,39 @@
+{
+  "name": "whizkid-agent-app",
+  "version": "1.0.10",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start --clear",
+    "android": "expo run:android",
+    "web": "expo start --web",
+    "export:web": "expo export --platform web --output-dir dist-web",
+    "check": "node scripts/check-project.js",
+    "expo:login": "eas-cli login",
+    "ios:internal": "eas-cli build --platform ios --profile ios-internal",
+    "ios:store": "eas-cli build --platform ios --profile ios-store",
+    "ios:simulator": "eas-cli build --platform ios --profile ios-simulator",
+    "ios:unsigned-ipa": "bash scripts/build-ios-unsigned-ipa.sh"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "latest",
+    "@react-native-async-storage/async-storage": "latest",
+    "expo": "latest",
+    "expo-clipboard": "latest",
+    "expo-file-system": "latest",
+    "expo-local-authentication": "latest",
+    "expo-secure-store": "latest",
+    "expo-sharing": "latest",
+    "lucide-react-native": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-native": "latest",
+    "react-native-safe-area-context": "latest",
+    "react-native-svg": "latest",
+    "react-native-web": "latest",
+    "react-native-webview": "^13.16.1"
+  },
+  "devDependencies": {
+    "@babel/core": "latest"
+  }
+}

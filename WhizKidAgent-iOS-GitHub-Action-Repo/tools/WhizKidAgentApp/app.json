@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "WhizKid 代理端",
+    "slug": "whizkid-agent-app",
+    "version": "1.0.10",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "newArchEnabled": false,
+    "userInterfaceStyle": "light",
+    "scheme": "whizkidagent",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "online.whizkid.agent",
+      "buildNumber": "11",
+      "infoPlist": {
+        "CFBundleDisplayName": "WhizKid 代理端",
+        "NSFaceIDUsageDescription": "用于启动后验证身份，保护代理令牌。",
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": false
+        }
+      }
+    },
+    "android": {
+      "package": "online.whizkid.agent",
+      "versionCode": 11,
+      "permissions": [
+        "INTERNET",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F7F8F4"
+      },
+      "usesCleartextTraffic": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "defaultApiBaseUrl": "https://api.whizkid.online:8443",
+      "eas": {
+        "projectId": "868bc723-0334-484f-90d8-5f4e7425d94a"
+      }
+    },
+    "owner": "2392836288"
+  }
+}
